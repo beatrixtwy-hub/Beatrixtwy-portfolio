@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tang Wan Yi Beatrix – Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+            color: #222;
+        }
+        header {
+            background: #1a1a1a;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 { margin: 0; font-size: 2.5rem; }
+        header p { font-size: 1.1rem; opacity: 0.8; }
+
+        .section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h2 { margin-top: 0; }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .project-card {
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tang Wan Yi Beatrix</h1>
+    <p>Marketing Specialist · E-commerce Executive · AI & Digital Strategy Enthusiast</p>
+</header>
+
+<section class="section">
+    <h2>About Me</h2>
+    <p>
+        Hi! I'm Beatrix, an e-commerce and marketing specialist with experience in digital strategy,
+        customer insights, campaign creation, and brand experience. I create data-driven and creative
+        content that resonates with consumers.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Skills</h2>
+    <ul>
+        <li>Digital Marketing & Campaign Strategy</li>
+        <li>E-commerce Fulfilment & Operations</li>
+        <li>Customer Service & Experience</li>
+        <li>Content Creation (TikTok, Meta, Web)</li>
+        <li>Data Insights & Reporting</li>
+    </ul>
+</section>
+
+<section class="section">
+    <h2>Projects & Work</h2>
+    <div class="projects">
+        <div class="project-card">
+            <h3>SRA Retail Awards Gala 2025</h3>
+            <p>Lead content strategist for Gen Z voting campaign using Instagram & TikTok.</p>
+        </div>
+        <div class="project-card">
+            <h3>Stuff'd Digital Design</h3>
+            <p>Created TikTok story visuals, Facebook feed posts, and a customer-retention webpage.</p>
+        </div>
+        <div class="project-card">
+            <h3>Idaten Udon Strategic Analysis</h3>
+            <p>Benchmarking and strategic insights for RE&S's udon offerings in Singapore.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Contact</h2>
+    <p>Email: <strong>your-email@example.com</strong></p>
+    <p>GitHub: <strong>github.com/yourusername</strong></p>
+</section>
+
+<footer>
+    © 2025 Tang Wan Yi Beatrix · Portfolio
+</footer>
+
+</body>
+</html>
